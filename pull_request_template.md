@@ -38,7 +38,7 @@ Anteprima: <!-- link all'anteprima di staging -->
 ## Screenshot
 <!-- Solo per modifiche all'interfaccia: prima e dopo. -->
 
-## Checklist di sicurezza (Allegato A, procedura di sviluppo sicuro)
+## Checklist di sicurezza (Procedura di sviluppo sicuro)
 - [ ] Ogni funzione server verifica utente, ruolo e cliente di appartenenza (OWASP A01)
 - [ ] Le nuove tabelle hanno Row Level Security attiva e testata (A01)
 - [ ] Input validati lato server: formati, campi ammessi, dimensioni (A05)

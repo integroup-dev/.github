@@ -10,7 +10,6 @@ Va letto prima di scrivere la prima riga di codice.
 - Si lavora solo con il **proprio** account GitHub. Gli account non si condividono mai.
 - I nuovi sviluppatori usano un account dedicato, registrato con l'email aziendale `@integroup.eu`.
 - L'autenticazione a due fattori (2FA) sull'account GitHub è obbligatoria.
-- Gli accessi ai repository vengono concessi uno per uno, solo ai progetti su cui si lavora.
 - Quando si lascia l'azienda, l'account viene rimosso dall'organizzazione e perde ogni accesso.
 
 ## 2. Come si lavora su un progetto
@@ -72,7 +71,7 @@ git push -u origin feature/DEV-12-export-pdf    # 4. pubblica il branch
 
 ## 6. Revisione e merge
 
-- Le pull request vengono rivedute e unite in `main` **solo da Stiven Hoxha e Alessandro**.
+- Le pull request vengono rivedute e unite in `main` **solo da Stiven e Alessandro**.
 - Nessuno approva né unisce la propria pull request.
 - Chi rivede controlla il codice (scheda *Files changed*), prova l'anteprima di staging
   e verifica il modulo compilato, poi sceglie:

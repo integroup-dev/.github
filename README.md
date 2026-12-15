@@ -16,4 +16,5 @@ Prima di iniziare a lavorare su un progetto, leggi `CONTRIBUTING.md`.
 1. Ogni attività nasce in Linear e ha un codice `DEV-n`.
 2. Il branch si chiama `tipo/dev-n-descrizione`, per esempio `feature/dev-12-login`.
 3. La pull request usa il modulo automatico e indica `Closes DEV-n`.
-4. Solo Stiven e Alessandro approvano e uniscono in `main`.
+4. Ogni pull request è approvata dal Revisore del codice, sempre diverso dall'autore, prima dell'unione in `main`.
+5. Il rilascio in produzione è autorizzato dall'Approvatore dei rilasci.

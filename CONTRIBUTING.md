@@ -71,7 +71,8 @@ git push -u origin feature/DEV-12-export-pdf    # 4. pubblica il branch
 
 ## 6. Revisione e merge
 
-- Le pull request vengono rivedute e unite in `main` **solo da Stiven e Alessandro**.
+- La PR è approvata dal Revisore del codice, sempre diverso dall'autore, secondo la checklist di sicurezza.
+- Dopo l'approvazione la PR viene unita in `main` e il branch eliminato.
 - Nessuno approva né unisce la propria pull request.
 - Chi rivede controlla il codice (scheda *Files changed*), prova l'anteprima di staging
   e verifica il modulo compilato, poi sceglie:

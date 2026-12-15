@@ -90,7 +90,7 @@ git push -u origin feature/DEV-12-export-pdf    # 4. pubblica il branch
   Gli avvisi di **Dependabot** vanno gestiti, non ignorati.
 - Il codice scritto con strumenti di intelligenza artificiale segue la stessa revisione;
   negli strumenti esterni non si incollano segreti né dati dei clienti.
-- Una vulnerabilità o un segreto esposto si segnala subito a Stiven o Alessandro.
+- Segnalare subito segreti esposti o vulnerabilità al Responsabile dello sviluppo.
 
 ## 8. Quando un'attività è finita
 
